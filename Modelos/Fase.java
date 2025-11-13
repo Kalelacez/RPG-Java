@@ -17,6 +17,7 @@ public class Fase extends JPanel implements ActionListener{
     private Image fundo;
     private Player player;
     private Timer timer;
+
     
     public Fase(){
         setFocusable(true);
@@ -36,6 +37,7 @@ public class Fase extends JPanel implements ActionListener{
         timer.start();
 
         }
+    
 
     //EXIBINDO IMAGEM NA TELA
     public void paint(Graphics g){
